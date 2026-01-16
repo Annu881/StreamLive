@@ -9,9 +9,12 @@
 ![MongoDB](https://img.shields.io/badge/MongoDB-4.4-47A248?style=for-the-badge&logo=mongodb)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-3.0-38B2AC?style=for-the-badge&logo=tailwind-css)
 
+
 A powerful, full-stack web application for playing RTSP livestreams with real-time, draggable, and resizable overlays.
 
 [🚀 Live Demo](#) • [📖 API Docs](#api-documentation) • [🐛 Report Bug](https://github.com/Annu881/StreamLive/issues)
+
+![StreamLive Dashboard](screenshots/dashboard-preview.png)
 
 </div>
 
