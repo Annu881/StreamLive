@@ -15,6 +15,7 @@ env/
 .env
 .venv
 *.log
+ffmpeg_log.txt
 
 # IDEs
 .vscode
